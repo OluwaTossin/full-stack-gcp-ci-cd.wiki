@@ -80,4 +80,5 @@ gcloud builds submit --config cloudbuild.yaml .
 ![image](https://github.com/user-attachments/assets/ee5b0910-9e80-4675-b268-137e6042bc65)
 
 [Previous: Step 3: Containerize the Application](./Step-3:-Containerize-the-Application)
+
 [Next: Step 5: Deploy to Google Cloud Run](./Step-5:-Deploy-to-Google-Cloud-Run)
