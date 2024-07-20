@@ -7,6 +7,8 @@
   cd backend
   npm init -y
   npm install express`
+![image](https://github.com/user-attachments/assets/e9c08b8f-3ad3-48c5-b40f-da7a7676676f)
+![image](https://github.com/user-attachments/assets/b3202d20-3774-40ec-a5ae-be6cce21c3e2)
 
 Create a file named index.js in the backend directory and add the following code:
 
@@ -44,16 +46,23 @@ Now, run the start command:
 ```
 npm start
 ```
+![image](https://github.com/user-attachments/assets/3c4d58bd-969e-45df-8bf7-2b348d0da470)
+![image](https://github.com/user-attachments/assets/987e05dc-176e-47b1-b6e4-ce55aeefc3cc)
+
 2. Frontend (React)
 In the VSCode terminal, run the following commands:
 ```
 cd ..
 npx create-react-app frontend
 ```
+![image](https://github.com/user-attachments/assets/77e6931f-9d1d-49c0-97b4-9848de4dc400)
+
 Start the development server:
 ```
 npm start
 ```
+![image](https://github.com/user-attachments/assets/24d618ab-d2cb-42e1-b986-21d84b0a141d)
+
 Modify the frontend/src/App.js file to fetch data from the backend:
 ```
 import React, { useEffect, useState } from 'react';
