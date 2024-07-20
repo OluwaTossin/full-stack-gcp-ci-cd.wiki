@@ -1,46 +1,16 @@
-## Deploy a full-stack application on GCP using Docker containers and automate the CI/CD pipeline with GitHub Actions.
+# Home
+
+Welcome to the Full-Stack GCP CI/CD Project Wiki!
+
+Follow the steps to set up and deploy your project:
+
+- [Step 1: Create a Git Repository](./Step-1:-Create-a-Git-Repository)
+- [Step 2: Set Up a Simple Full-Stack Application](./Step-2:-Set-Up-a-Simple-Full-Stack-Application)
+- [Step 3: Containerize the Application](./Step-3:-Containerize-the-Application)
+- [Step 4: Push Docker Images to Google Container Registry (GCR)](./Step-4:-Push-Docker-Images-to-Google-Container-Registry-(GCR))
+- [Step 5: Deploy to Google Cloud Run](./Step-5:-Deploy-to-Google-Cloud-Run)
+- [Step 6: Set Up CI/CD Pipeline with GitHub Actions](./Step-6:-Set-Up-CI-CD-Pipeline-with-GitHub-Actions)
+- [Step 7: Monitoring and Logging](./Step-7:-Monitoring-and-Logging)
 
 
-**Steps:**
-
-
-**Set Up GCP Infrastructure: **
-
-Use Google Cloud Run or Google Compute Engine for hosting your application.
-
-Define infrastructure using Terraform.
-
-Containerize Full-Stack Application:
-
-
-**Create Dockerfiles for both frontend and backend services.**
-
-Push Docker images to Google Container Registry (GCR).
-
-Deploy to Cloud Run or GCE:
-
-
-**Use Google Cloud Run for a fully managed container service.**
-
-Alternatively, use Google Compute Engine (GCE) with a managed instance group for container deployment.
-
-CI/CD Pipeline with GitHub Actions:
-
-
-**Create workflows to build, test, and push Docker images to GCR.**
-
-Deploy your application to Cloud Run or GCE using GitHub Actions.
-
-Monitoring and Logging:
-
-
-**Use Google Cloud Operations Suite for monitoring and logging.**
-
-Set up alerts and dashboards for visibility into your application's health.
-
-**Security:**
-
-
-Use IAM roles and service accounts to manage access.
-
-Set up network security rules and VPC service controls.
+[Next: Step 1: Create a Git Repository](./Step-1:-Create-a-Git-Repository)
