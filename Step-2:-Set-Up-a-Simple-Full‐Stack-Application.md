@@ -1,4 +1,4 @@
-## 1. Backend (Node.js)
+## Backend (Node.js)
 - In the VSCode terminal, run the following commands:
 
 ` mkdir backend
