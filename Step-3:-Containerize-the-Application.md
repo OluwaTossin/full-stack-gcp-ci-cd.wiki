@@ -20,3 +20,6 @@ COPY . .
 EXPOSE 3000
 CMD ["npm", "start"]
  ```
+[Previous: Step 2: Set Up a Simple Full-Stack Application](./Step-2:-Set-Up-a-Simple-Full-Stack-Application)
+
+[Next: Step 4: Push Docker Images to Google Container Registry (GCR)](./Step-4:-Push-Docker-Images-to-Google-Container-Registry-(GCR))
