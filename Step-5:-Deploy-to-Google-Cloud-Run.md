@@ -11,3 +11,8 @@ Run the following command to deploy the frontend service:
 gcloud run deploy frontend --image gcr.io/seventh-site-429808-k1/frontend:latest --platform managed --region us-central1
 ```
 ![image](https://github.com/user-attachments/assets/9073e62c-8ab1-4540-ac44-5ab03c882e63)
+
+
+[Previous: Step 4: Push Docker Images to Google Container Registry (GCR)](./Step-4:-Push-Docker-Images-to-Google-Container-Registry-(GCR))
+
+[Next: Step 6: Set Up CI/CD Pipeline with GitHub Actions](./Step-6:-Set-Up-CI-CD-Pipeline-with-GitHub-Actions)
