@@ -92,3 +92,7 @@ git add .
 git commit -m "Set up basic backend and frontend applications, and added Docker support"
 git push origin main
 ```
+
+[Previous: Step 1: Create a Git Repository](./Step-1:-Create-a-Git-Repository)
+
+[Next: Step 3: Containerize the Application](./Step-3:-Containerize-the-Application)
