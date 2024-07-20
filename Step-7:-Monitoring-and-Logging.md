@@ -45,3 +45,7 @@ Set up monitoring and logging for your Cloud Run services using the GCP Console.
 ![image](https://github.com/user-attachments/assets/6f5c6da2-817e-4464-9aa5-3b9e93bcdc13)
 ![image](https://github.com/user-attachments/assets/83d4cc99-cfe2-469c-a1c8-3a24f363b609)
 ![image](https://github.com/user-attachments/assets/b8cc2ee0-bb7a-429f-aa5e-856d6c3685f9)
+
+[Previous: Step 6: Set Up CI/CD Pipeline with GitHub Actions](./Step-6:-Set-Up-CI-CD-Pipeline-with-GitHub-Actions)
+
+[Next: Home](./Step-1:-wiki)
