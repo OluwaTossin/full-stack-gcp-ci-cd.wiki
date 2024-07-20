@@ -1,5 +1,3 @@
-# Step 2: Set Up a Simple Full-Stack Application
-
 ## 1. Backend (Node.js)
 - In the VSCode terminal, run the following commands:
 
